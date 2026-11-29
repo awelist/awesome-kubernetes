@@ -126,6 +126,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Kubecost](https://www.kubecost.com/) – Cost monitoring and optimization.
 - [Keda](https://keda.sh/) – Kubernetes Event-driven Autoscaling.
 - [Velero](https://velero.io/) – Backup and restore for Kubernetes.
+- [Agent Barn](https://github.com/aai-labs/agent-barn) – Open-source control plane for AI agents, deployed with Helm on your own Kubernetes cluster.
 
 ## Related Awesome Lists
 
